@@ -83,7 +83,7 @@
       "line": 1423,
       "page": 47,
       "y": 167.92,
-      "tone": 2
+      "tone": 1
     },
     "equation:1.10": {
       "line": 129,
@@ -984,7 +984,7 @@
       "line": 36,
       "page": 1,
       "y": 620.17,
-      "tone": 1
+      "tone": 2
     },
     "equation:m.1.10": {
       "line": 129,
@@ -1805,13 +1805,13 @@
       "line": 1411,
       "page": 46,
       "y": 548.35,
-      "tone": 2
+      "tone": 1
     },
     "equation:m.8.2": {
       "line": 1417,
       "page": 46,
       "y": 667.57,
-      "tone": 2
+      "tone": 1
     },
     "equation:m.a.1": {
       "line": 1449,
@@ -2317,13 +2317,13 @@
       "line": 1402,
       "page": 46,
       "y": 384.14,
-      "tone": 2
+      "tone": 1
     },
     "proposition:m.8.4": {
       "line": 1431,
       "page": 47,
       "y": 291.56,
-      "tone": 2
+      "tone": 1
     },
     "remark:1.2": {
       "line": 54,
@@ -2335,7 +2335,7 @@
       "line": 54,
       "page": 2,
       "y": 438.68,
-      "tone": 1
+      "tone": 2
     },
     "section:1": {
       "line": 27,
@@ -2574,19 +2574,19 @@
       "line": 1388,
       "page": 46,
       "y": 74.39,
-      "tone": 2
+      "tone": 1
     },
     "section:8.2": {
       "line": 1400,
       "page": 46,
       "y": 365.33,
-      "tone": 2
+      "tone": 1
     },
     "section:8.3": {
       "line": 1429,
       "page": 47,
       "y": 274.05,
-      "tone": 2
+      "tone": 1
     },
     "section:a": {
       "line": 1442,
@@ -2855,25 +2855,25 @@
       "line": 1379,
       "page": 45,
       "y": 635.11,
-      "tone": 2
+      "tone": 1
     },
     "section:m.8.1": {
       "line": 1388,
       "page": 46,
       "y": 74.39,
-      "tone": 2
+      "tone": 1
     },
     "section:m.8.2": {
       "line": 1400,
       "page": 46,
       "y": 365.33,
-      "tone": 2
+      "tone": 1
     },
     "section:m.8.3": {
       "line": 1429,
       "page": 47,
       "y": 274.05,
-      "tone": 2
+      "tone": 1
     },
     "section:m.a": {
       "line": 1442,
@@ -2945,7 +2945,7 @@
       "line": 45,
       "page": 2,
       "y": 298.78,
-      "tone": 1
+      "tone": 2
     },
     "theorem:m.4.2": {
       "line": 713,

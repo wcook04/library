@@ -1,0 +1,1 @@
+export{c as fetchModule,p as shellResource}from"./data-BL0nSRZX.js";

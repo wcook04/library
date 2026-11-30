@@ -2,976 +2,976 @@
   "schema": "paper-references/1",
   "targets": {
     "appendix:a": {
-      "line": 1662,
+      "line": 1664,
       "page": 56,
       "y": 196.34,
       "tone": 7
     },
     "appendix:a.1": {
-      "line": 1687,
+      "line": 1689,
       "page": 57,
       "y": 71.6,
       "tone": 7
     },
     "appendix:a.2": {
-      "line": 1729,
+      "line": 1731,
       "page": 58,
       "y": 467.71,
       "tone": 7
     },
     "appendix:b": {
-      "line": 1745,
+      "line": 1747,
       "page": 59,
       "y": 240.7,
       "tone": 13
     },
     "appendix:c": {
-      "line": 1767,
+      "line": 1769,
       "page": 60,
       "y": 73.17,
       "tone": 13
     },
     "appendix:d": {
-      "line": 1783,
+      "line": 1785,
       "page": 60,
       "y": 308.71,
       "tone": 13
     },
     "appendix:m.a": {
-      "line": 1662,
+      "line": 1664,
       "page": 56,
       "y": 196.34,
       "tone": 7
     },
     "appendix:m.a.1": {
-      "line": 1687,
+      "line": 1689,
       "page": 57,
       "y": 71.6,
       "tone": 7
     },
     "appendix:m.a.2": {
-      "line": 1729,
+      "line": 1731,
       "page": 58,
       "y": 467.71,
       "tone": 7
     },
     "appendix:m.b": {
-      "line": 1745,
+      "line": 1747,
       "page": 59,
       "y": 240.7,
       "tone": 13
     },
     "appendix:m.c": {
-      "line": 1767,
+      "line": 1769,
       "page": 60,
       "y": 73.17,
       "tone": 13
     },
     "appendix:m.d": {
-      "line": 1783,
+      "line": 1785,
       "page": 60,
       "y": 308.71,
       "tone": 13
     },
     "corollary:8.3": {
-      "line": 1615,
+      "line": 1617,
       "page": 54,
       "y": 243.51,
       "tone": 2
     },
     "corollary:m.8.3": {
-      "line": 1615,
+      "line": 1617,
       "page": 54,
       "y": 243.51,
       "tone": 2
     },
     "equation:1.10": {
-      "line": 152,
+      "line": 154,
       "page": 6,
-      "y": 299.58,
+      "y": 325.74,
       "tone": 6
     },
     "equation:1.11": {
-      "line": 155,
+      "line": 157,
       "page": 6,
-      "y": 374.41,
+      "y": 400.57,
       "tone": 6
     },
     "equation:1.12": {
-      "line": 191,
+      "line": 193,
       "page": 8,
-      "y": 379.67,
+      "y": 407.84,
       "tone": 11
     },
     "equation:1.13": {
-      "line": 235,
+      "line": 237,
       "page": 10,
-      "y": 649.62,
+      "y": 675.52,
       "tone": 3
     },
     "equation:1.14": {
-      "line": 249,
+      "line": 251,
       "page": 11,
       "y": 107.4,
       "tone": 3
     },
     "equation:1.15": {
-      "line": 253,
+      "line": 255,
       "page": 11,
       "y": 220.51,
       "tone": 3
     },
     "equation:1.4": {
-      "line": 71,
+      "line": 73,
       "page": 2,
-      "y": 624.44,
+      "y": 650.35,
       "tone": 5
     },
     "equation:1.5": {
-      "line": 118,
+      "line": 120,
       "page": 5,
-      "y": 317.45,
+      "y": 343.36,
       "tone": 7
     },
     "equation:1.6": {
-      "line": 125,
+      "line": 127,
       "page": 5,
-      "y": 391.28,
+      "y": 417.18,
       "tone": 7
     },
     "equation:1.7": {
-      "line": 133,
+      "line": 135,
       "page": 5,
-      "y": 459.06
+      "y": 484.97
     },
     "equation:1.8": {
-      "line": 139,
+      "line": 141,
       "page": 5,
-      "y": 551.35
+      "y": 577.25
     },
     "equation:1.9": {
-      "line": 144,
+      "line": 146,
       "page": 5,
-      "y": 671.33,
+      "y": 697.24,
       "tone": 7
     },
     "equation:2.10": {
-      "line": 391,
+      "line": 393,
       "page": 15,
       "y": 523.49,
       "tone": 4
     },
     "equation:2.11": {
-      "line": 393,
+      "line": 395,
       "page": 15,
       "y": 564.44,
       "tone": 4
     },
     "equation:2.12": {
-      "line": 448,
+      "line": 450,
       "page": 17,
       "y": 415.69,
       "tone": 4
     },
     "equation:2.13": {
-      "line": 453,
+      "line": 455,
       "page": 17,
       "y": 530.69,
       "tone": 4
     },
     "equation:2.14": {
-      "line": 456,
+      "line": 458,
       "page": 17,
       "y": 571.76,
       "tone": 4
     },
     "equation:2.15": {
-      "line": 481,
+      "line": 483,
       "page": 18,
       "y": 520.92,
       "tone": 4
     },
     "equation:2.16": {
-      "line": 485,
+      "line": 487,
       "page": 19,
       "y": 90.65,
       "tone": 4
     },
     "equation:2.17": {
-      "line": 498,
+      "line": 500,
       "page": 19,
       "y": 396.02,
       "tone": 4
     },
     "equation:2.18": {
-      "line": 500,
+      "line": 502,
       "page": 19,
       "y": 442.82,
       "tone": 4
     },
     "equation:2.19": {
-      "line": 535,
+      "line": 537,
       "page": 20,
       "y": 672.82,
       "tone": 4
     },
     "equation:2.20": {
-      "line": 547,
+      "line": 549,
       "page": 21,
       "y": 331.6,
       "tone": 4
     },
     "equation:2.21": {
-      "line": 551,
+      "line": 553,
       "page": 21,
       "y": 361.79,
       "tone": 4
     },
     "equation:2.22": {
-      "line": 573,
+      "line": 575,
       "page": 22,
       "y": 113.25,
       "tone": 4
     },
     "equation:2.23": {
-      "line": 597,
+      "line": 599,
       "page": 22,
       "y": 576.47,
       "tone": 4
     },
     "equation:2.24": {
-      "line": 600,
+      "line": 602,
       "page": 22,
       "y": 618.63,
       "tone": 4
     },
     "equation:2.6": {
-      "line": 368,
+      "line": 370,
       "page": 15,
       "y": 109.59,
       "tone": 4
     },
     "equation:2.7": {
-      "line": 372,
+      "line": 374,
       "page": 15,
       "y": 228.74,
       "tone": 4
     },
     "equation:2.8": {
-      "line": 377,
+      "line": 379,
       "page": 15,
       "y": 310.12,
       "tone": 4
     },
     "equation:2.9": {
-      "line": 385,
+      "line": 387,
       "page": 15,
       "y": 432.24,
       "tone": 4
     },
     "equation:3.1": {
-      "line": 679,
+      "line": 681,
       "page": 25,
       "y": 217.6,
       "tone": 6
     },
     "equation:3.2": {
-      "line": 685,
+      "line": 687,
       "page": 25,
       "y": 361.35,
       "tone": 6
     },
     "equation:3.3": {
-      "line": 690,
+      "line": 692,
       "page": 25,
       "y": 459.56,
       "tone": 6
     },
     "equation:3.4": {
-      "line": 694,
+      "line": 696,
       "page": 25,
       "y": 580.42,
       "tone": 6
     },
     "equation:3.5": {
-      "line": 699,
+      "line": 701,
       "page": 26,
       "y": 107.4,
       "tone": 6
     },
     "equation:3.6": {
-      "line": 702,
+      "line": 704,
       "page": 26,
       "y": 189.61,
       "tone": 6
     },
     "equation:3.7": {
-      "line": 710,
+      "line": 712,
       "page": 26,
       "y": 441.23,
       "tone": 6
     },
     "equation:3.8": {
-      "line": 712,
+      "line": 714,
       "page": 26,
       "y": 515.05,
       "tone": 6
     },
     "equation:4.1": {
-      "line": 760,
+      "line": 762,
       "tone": 7
     },
     "equation:4.10": {
-      "line": 835,
+      "line": 837,
       "page": 30,
       "y": 189.76,
       "tone": 7
     },
     "equation:4.11": {
-      "line": 839,
+      "line": 841,
       "page": 30,
       "y": 268.11,
       "tone": 7
     },
     "equation:4.12": {
-      "line": 842,
+      "line": 844,
       "page": 30,
       "y": 303.08,
       "tone": 7
     },
     "equation:4.2": {
-      "line": 763,
+      "line": 765,
       "page": 28,
       "y": 205.76,
       "tone": 7
     },
     "equation:4.3": {
-      "line": 765,
+      "line": 767,
       "page": 28,
       "y": 266.82,
       "tone": 7
     },
     "equation:4.4": {
-      "line": 774,
+      "line": 776,
       "page": 28,
       "y": 412.89,
       "tone": 7
     },
     "equation:4.5": {
-      "line": 781,
+      "line": 783,
       "page": 28,
       "y": 561.67,
       "tone": 7
     },
     "equation:4.6": {
-      "line": 785,
+      "line": 787,
       "page": 28,
       "y": 659.99,
       "tone": 7
     },
     "equation:4.7": {
-      "line": 809,
+      "line": 811,
       "page": 29,
       "y": 372.91,
       "tone": 7
     },
     "equation:4.8": {
-      "line": 814,
+      "line": 816,
       "page": 29,
       "y": 437.39,
       "tone": 7
     },
     "equation:4.9": {
-      "line": 828,
+      "line": 830,
       "page": 29,
       "y": 632.43,
       "tone": 7
     },
     "equation:5.1": {
-      "line": 871,
+      "line": 873,
       "page": 31,
       "y": 384.04,
       "tone": 10
     },
     "equation:5.10": {
-      "line": 929,
+      "line": 931,
       "page": 33,
       "y": 555.56,
       "tone": 10
     },
     "equation:5.11": {
-      "line": 938,
+      "line": 940,
       "page": 33,
       "y": 618.38,
       "tone": 12
     },
     "equation:5.12": {
-      "line": 944,
+      "line": 946,
       "page": 34,
       "y": 104.33,
       "tone": 12
     },
     "equation:5.13": {
-      "line": 949,
+      "line": 951,
       "page": 34,
       "y": 185.84,
       "tone": 12
     },
     "equation:5.14": {
-      "line": 951,
+      "line": 953,
       "page": 34,
       "y": 276.46,
       "tone": 12
     },
     "equation:5.15": {
-      "line": 962,
+      "line": 964,
       "page": 34,
       "y": 415.65,
       "tone": 11
     },
     "equation:5.16": {
-      "line": 964,
+      "line": 966,
       "page": 34,
       "y": 463.98,
       "tone": 11
     },
     "equation:5.17": {
-      "line": 966,
+      "line": 968,
       "page": 34,
       "y": 498.95,
       "tone": 11
     },
     "equation:5.18": {
-      "line": 972,
+      "line": 974,
       "page": 34,
       "y": 668.03,
       "tone": 11
     },
     "equation:5.19": {
-      "line": 977,
+      "line": 979,
       "page": 35,
       "y": 90.65,
       "tone": 11
     },
     "equation:5.2": {
-      "line": 873,
+      "line": 875,
       "page": 31,
       "y": 470.81,
       "tone": 10
     },
     "equation:5.20": {
-      "line": 982,
+      "line": 984,
       "page": 35,
       "y": 154.52,
       "tone": 11
     },
     "equation:5.21": {
-      "line": 987,
+      "line": 989,
       "page": 35,
       "y": 203.6,
       "tone": 11
     },
     "equation:5.22": {
-      "line": 992,
+      "line": 994,
       "page": 35,
       "y": 240.26,
       "tone": 11
     },
     "equation:5.23": {
-      "line": 1005,
+      "line": 1007,
       "page": 35,
       "y": 489.0,
       "tone": 11
     },
     "equation:5.24": {
-      "line": 1023,
+      "line": 1025,
       "page": 36,
       "y": 254.93,
       "tone": 11
     },
     "equation:5.25": {
-      "line": 1043,
+      "line": 1045,
       "page": 36,
       "y": 605.85,
       "tone": 11
     },
     "equation:5.26": {
-      "line": 1052,
+      "line": 1054,
       "page": 37,
       "y": 162.53,
       "tone": 11
     },
     "equation:5.27": {
-      "line": 1055,
+      "line": 1057,
       "page": 37,
       "y": 216.59,
       "tone": 11
     },
     "equation:5.28": {
-      "line": 1057,
+      "line": 1059,
       "page": 37,
       "y": 274.48,
       "tone": 11
     },
     "equation:5.29": {
-      "line": 1100,
+      "line": 1102,
       "page": 38,
       "y": 196.84,
       "tone": 11
     },
     "equation:5.3": {
-      "line": 878,
+      "line": 880,
       "page": 31,
       "y": 532.36,
       "tone": 10
     },
     "equation:5.30": {
-      "line": 1102,
+      "line": 1104,
       "page": 38,
       "y": 262.01,
       "tone": 11
     },
     "equation:5.31": {
-      "line": 1128,
+      "line": 1130,
       "page": 39,
       "y": 136.71,
       "tone": 11
     },
     "equation:5.32": {
-      "line": 1132,
+      "line": 1134,
       "page": 39,
       "y": 172.84,
       "tone": 11
     },
     "equation:5.33": {
-      "line": 1142,
+      "line": 1144,
       "page": 39,
       "y": 274.26,
       "tone": 11
     },
     "equation:5.34": {
-      "line": 1153,
+      "line": 1155,
       "page": 39,
       "y": 590.87,
       "tone": 11
     },
     "equation:5.35": {
-      "line": 1155,
+      "line": 1157,
       "page": 39,
       "y": 609.97,
       "tone": 11
     },
     "equation:5.36": {
-      "line": 1157,
+      "line": 1159,
       "page": 39,
       "y": 629.06,
       "tone": 11
     },
     "equation:5.37": {
-      "line": 1161,
+      "line": 1163,
       "page": 39,
       "y": 689.27,
       "tone": 11
     },
     "equation:5.38": {
-      "line": 1163,
+      "line": 1165,
       "page": 40,
       "y": 91.42,
       "tone": 11
     },
     "equation:5.39": {
-      "line": 1172,
+      "line": 1174,
       "page": 40,
       "y": 153.21,
       "tone": 11
     },
     "equation:5.4": {
-      "line": 884,
+      "line": 886,
       "page": 31,
       "y": 655.62,
       "tone": 10
     },
     "equation:5.40": {
-      "line": 1177,
+      "line": 1179,
       "page": 40,
       "y": 250.2,
       "tone": 11
     },
     "equation:5.41": {
-      "line": 1184,
+      "line": 1186,
       "page": 40,
       "y": 444.15,
       "tone": 11
     },
     "equation:5.42": {
-      "line": 1194,
+      "line": 1196,
       "page": 40,
       "y": 629.93,
       "tone": 11
     },
     "equation:5.43": {
-      "line": 1215,
+      "line": 1217,
       "page": 41,
       "y": 651.99,
       "tone": 9
     },
     "equation:5.44": {
-      "line": 1223,
+      "line": 1225,
       "page": 42,
       "y": 118.78,
       "tone": 9
     },
     "equation:5.45": {
-      "line": 1226,
+      "line": 1228,
       "page": 42,
       "y": 150.74,
       "tone": 9
     },
     "equation:5.46": {
-      "line": 1236,
+      "line": 1238,
       "page": 42,
       "y": 457.25,
       "tone": 9
     },
     "equation:5.47": {
-      "line": 1239,
+      "line": 1241,
       "page": 42,
       "y": 494.01,
       "tone": 9
     },
     "equation:5.48": {
-      "line": 1249,
+      "line": 1251,
       "page": 42,
       "y": 538.97,
       "tone": 9
     },
     "equation:5.49": {
-      "line": 1260,
+      "line": 1262,
       "page": 43,
       "y": 195.02,
       "tone": 8
     },
     "equation:5.5": {
-      "line": 892,
+      "line": 894,
       "page": 32,
       "y": 135.57,
       "tone": 10
     },
     "equation:5.50": {
-      "line": 1265,
+      "line": 1267,
       "page": 43,
       "y": 230.75,
       "tone": 8
     },
     "equation:5.51": {
-      "line": 1274,
+      "line": 1276,
       "page": 43,
       "y": 286.23,
       "tone": 8
     },
     "equation:5.52": {
-      "line": 1285,
+      "line": 1287,
       "page": 43,
       "y": 573.45,
       "tone": 8
     },
     "equation:5.53": {
-      "line": 1297,
+      "line": 1299,
       "page": 44,
       "y": 382.03,
       "tone": 8
     },
     "equation:5.54": {
-      "line": 1305,
+      "line": 1307,
       "page": 44,
       "y": 573.42
     },
     "equation:5.55": {
-      "line": 1324,
+      "line": 1326,
       "page": 45,
       "y": 316.54,
       "tone": 10
     },
     "equation:5.56": {
-      "line": 1328,
+      "line": 1330,
       "tone": 10
     },
     "equation:5.57": {
-      "line": 1331,
+      "line": 1333,
       "page": 45,
       "y": 417.45,
       "tone": 10
     },
     "equation:5.58": {
-      "line": 1337,
+      "line": 1339,
       "page": 45,
       "y": 493.26,
       "tone": 10
     },
     "equation:5.59": {
-      "line": 1340,
+      "line": 1342,
       "page": 45,
       "y": 570.96,
       "tone": 10
     },
     "equation:5.6": {
-      "line": 896,
+      "line": 898,
       "page": 32,
       "y": 346.91,
       "tone": 10
     },
     "equation:5.7": {
-      "line": 911,
+      "line": 913,
       "page": 32,
       "y": 706.78,
       "tone": 10
     },
     "equation:5.8": {
-      "line": 914,
+      "line": 916,
       "page": 33,
       "y": 90.89,
       "tone": 10
     },
     "equation:5.9": {
-      "line": 922,
+      "line": 924,
       "page": 33,
       "y": 334.58,
       "tone": 10
     },
     "equation:6.1": {
-      "line": 1374,
+      "line": 1376,
       "page": 46,
       "y": 396.25,
       "tone": 3
     },
     "equation:6.2": {
-      "line": 1377,
+      "line": 1379,
       "page": 46,
       "y": 470.07,
       "tone": 3
     },
     "equation:6.3": {
-      "line": 1381,
+      "line": 1383,
       "page": 46,
       "y": 518.79,
       "tone": 3
     },
     "equation:6.4": {
-      "line": 1383,
+      "line": 1385,
       "page": 46,
       "y": 606.28,
       "tone": 3
     },
     "equation:6.5": {
-      "line": 1399,
+      "line": 1401,
       "page": 47,
       "y": 312.53,
       "tone": 3
     },
     "equation:6.6": {
-      "line": 1407,
+      "line": 1409,
       "page": 47,
       "y": 539.55,
       "tone": 3
     },
     "equation:6.7": {
-      "line": 1413,
+      "line": 1415,
       "page": 48,
       "y": 96.71,
       "tone": 3
     },
     "equation:6.8": {
-      "line": 1419,
+      "line": 1421,
       "page": 48,
       "y": 207.35,
       "tone": 3
     },
     "equation:7.1": {
-      "line": 1437,
+      "line": 1439,
       "page": 48,
       "y": 449.16,
       "tone": 3
     },
     "equation:7.10": {
-      "line": 1528,
+      "line": 1530,
       "page": 51,
       "y": 478.46,
       "tone": 3
     },
     "equation:7.11": {
-      "line": 1535,
+      "line": 1537,
       "page": 51,
       "y": 596.94,
       "tone": 3
     },
     "equation:7.12": {
-      "line": 1541,
+      "line": 1543,
       "page": 51,
       "y": 710.08,
       "tone": 3
     },
     "equation:7.2": {
-      "line": 1443,
+      "line": 1445,
       "page": 48,
       "y": 648.62,
       "tone": 3
     },
     "equation:7.3": {
-      "line": 1462,
+      "line": 1464,
       "page": 49,
       "y": 254.51,
       "tone": 3
     },
     "equation:7.4": {
-      "line": 1468,
+      "line": 1470,
       "page": 49,
       "y": 312.85,
       "tone": 3
     },
     "equation:7.5": {
-      "line": 1482,
+      "line": 1484,
       "page": 49,
       "y": 560.55,
       "tone": 3
     },
     "equation:7.6": {
-      "line": 1486,
+      "line": 1488,
       "page": 49,
       "y": 628.62,
       "tone": 3
     },
     "equation:7.7": {
-      "line": 1490,
+      "line": 1492,
       "page": 50,
       "y": 109.15,
       "tone": 3
     },
     "equation:7.8": {
-      "line": 1494,
+      "line": 1496,
       "page": 50,
       "y": 224.72,
       "tone": 3
     },
     "equation:7.9": {
-      "line": 1519,
+      "line": 1521,
       "page": 51,
       "y": 184.89,
       "tone": 3
     },
     "equation:8.1": {
-      "line": 1601,
+      "line": 1603,
       "page": 53,
       "y": 595.31,
       "tone": 2
     },
     "equation:8.2": {
-      "line": 1607,
+      "line": 1609,
       "page": 54,
       "y": 105.96,
       "tone": 2
     },
     "equation:a.1": {
-      "line": 1669,
+      "line": 1671,
       "page": 56,
       "y": 325.06,
       "tone": 7
     },
     "equation:a.2": {
-      "line": 1672,
+      "line": 1674,
       "page": 56,
       "y": 348.52,
       "tone": 7
     },
     "equation:a.3": {
-      "line": 1677,
+      "line": 1679,
       "page": 56,
       "y": 471.1,
       "tone": 7
     },
     "equation:a.4": {
-      "line": 1692,
+      "line": 1694,
       "page": 57,
       "y": 178.65,
       "tone": 7
     },
     "equation:a.5": {
-      "line": 1696,
+      "line": 1698,
       "page": 57,
       "y": 227.56,
       "tone": 7
     },
     "equation:a.6": {
-      "line": 1710,
+      "line": 1712,
       "page": 57,
       "y": 533.13,
       "tone": 7
     },
     "equation:a.7": {
-      "line": 1716,
+      "line": 1718,
       "page": 58,
       "y": 109.33,
       "tone": 7
     },
     "equation:a.8": {
-      "line": 1732,
+      "line": 1734,
       "page": 58,
       "y": 531.47,
       "tone": 7
     },
     "equation:a.9": {
-      "line": 1734,
+      "line": 1736,
       "page": 58,
       "y": 618.63,
       "tone": 7
     },
     "equation:b.1": {
-      "line": 1752,
+      "line": 1754,
       "page": 59,
       "y": 403.96,
       "tone": 13
     },
     "equation:b.2": {
-      "line": 1755,
+      "line": 1757,
       "page": 59,
       "y": 454.02,
       "tone": 13
     },
     "equation:d.1": {
-      "line": 1792,
+      "line": 1794,
       "page": 60,
       "y": 452.43,
       "tone": 13
     },
     "equation:d.2": {
-      "line": 1801,
+      "line": 1803,
       "tone": 13
     },
     "equation:d.3": {
-      "line": 1808,
+      "line": 1810,
       "page": 60,
       "y": 661.22,
       "tone": 13
     },
     "equation:d.4": {
-      "line": 1810,
+      "line": 1812,
       "page": 60,
       "y": 687.82,
       "tone": 13
     },
     "equation:d.5": {
-      "line": 1815,
+      "line": 1817,
       "page": 61,
       "y": 86.12,
       "tone": 13
     },
     "equation:d.6": {
-      "line": 1823,
+      "line": 1825,
       "page": 61,
       "y": 265.88,
       "tone": 13
     },
     "equation:d.7": {
-      "line": 1840,
+      "line": 1842,
       "page": 62,
       "y": 142.73,
       "tone": 13
@@ -983,37 +983,37 @@
       "tone": 1
     },
     "equation:m.1.10": {
-      "line": 152,
+      "line": 154,
       "page": 6,
-      "y": 299.58,
+      "y": 325.74,
       "tone": 6
     },
     "equation:m.1.11": {
-      "line": 155,
+      "line": 157,
       "page": 6,
-      "y": 374.41,
+      "y": 400.57,
       "tone": 6
     },
     "equation:m.1.12": {
-      "line": 191,
+      "line": 193,
       "page": 8,
-      "y": 379.67,
+      "y": 407.84,
       "tone": 11
     },
     "equation:m.1.13": {
-      "line": 235,
+      "line": 237,
       "page": 10,
-      "y": 649.62,
+      "y": 675.52,
       "tone": 3
     },
     "equation:m.1.14": {
-      "line": 249,
+      "line": 251,
       "page": 11,
       "y": 107.4,
       "tone": 3
     },
     "equation:m.1.15": {
-      "line": 253,
+      "line": 255,
       "page": 11,
       "y": 220.51,
       "tone": 3
@@ -1031,1281 +1031,1281 @@
       "tone": 1
     },
     "equation:m.1.4": {
-      "line": 71,
+      "line": 73,
       "page": 2,
-      "y": 624.44,
+      "y": 650.35,
       "tone": 5
     },
     "equation:m.1.5": {
-      "line": 118,
+      "line": 120,
       "page": 5,
-      "y": 317.45,
+      "y": 343.36,
       "tone": 7
     },
     "equation:m.1.6": {
-      "line": 125,
+      "line": 127,
       "page": 5,
-      "y": 391.28,
+      "y": 417.18,
       "tone": 7
     },
     "equation:m.1.7": {
-      "line": 133,
+      "line": 135,
       "page": 5,
-      "y": 459.06
+      "y": 484.97
     },
     "equation:m.1.8": {
-      "line": 139,
+      "line": 141,
       "page": 5,
-      "y": 551.35
+      "y": 577.25
     },
     "equation:m.1.9": {
-      "line": 144,
+      "line": 146,
       "page": 5,
-      "y": 671.33,
+      "y": 697.24,
       "tone": 7
     },
     "equation:m.2.1": {
-      "line": 277,
+      "line": 279,
       "page": 11,
       "y": 467.59,
       "tone": 5
     },
     "equation:m.2.10": {
-      "line": 391,
+      "line": 393,
       "page": 15,
       "y": 523.49,
       "tone": 4
     },
     "equation:m.2.11": {
-      "line": 393,
+      "line": 395,
       "page": 15,
       "y": 564.44,
       "tone": 4
     },
     "equation:m.2.12": {
-      "line": 448,
+      "line": 450,
       "page": 17,
       "y": 415.69,
       "tone": 4
     },
     "equation:m.2.13": {
-      "line": 453,
+      "line": 455,
       "page": 17,
       "y": 530.69,
       "tone": 4
     },
     "equation:m.2.14": {
-      "line": 456,
+      "line": 458,
       "page": 17,
       "y": 571.76,
       "tone": 4
     },
     "equation:m.2.15": {
-      "line": 481,
+      "line": 483,
       "page": 18,
       "y": 520.92,
       "tone": 4
     },
     "equation:m.2.16": {
-      "line": 485,
+      "line": 487,
       "page": 19,
       "y": 90.65,
       "tone": 4
     },
     "equation:m.2.17": {
-      "line": 498,
+      "line": 500,
       "page": 19,
       "y": 396.02,
       "tone": 4
     },
     "equation:m.2.18": {
-      "line": 500,
+      "line": 502,
       "page": 19,
       "y": 442.82,
       "tone": 4
     },
     "equation:m.2.19": {
-      "line": 535,
+      "line": 537,
       "page": 20,
       "y": 672.82,
       "tone": 4
     },
     "equation:m.2.2": {
-      "line": 295,
+      "line": 297,
       "page": 12,
       "y": 261.75,
       "tone": 5
     },
     "equation:m.2.20": {
-      "line": 547,
+      "line": 549,
       "page": 21,
       "y": 331.6,
       "tone": 4
     },
     "equation:m.2.21": {
-      "line": 551,
+      "line": 553,
       "page": 21,
       "y": 361.79,
       "tone": 4
     },
     "equation:m.2.22": {
-      "line": 573,
+      "line": 575,
       "page": 22,
       "y": 113.25,
       "tone": 4
     },
     "equation:m.2.23": {
-      "line": 597,
+      "line": 599,
       "page": 22,
       "y": 576.47,
       "tone": 4
     },
     "equation:m.2.24": {
-      "line": 600,
+      "line": 602,
       "page": 22,
       "y": 618.63,
       "tone": 4
     },
     "equation:m.2.3": {
-      "line": 325,
+      "line": 327,
       "page": 13,
       "y": 443.01,
       "tone": 4
     },
     "equation:m.2.4": {
-      "line": 332,
+      "line": 334,
       "page": 13,
       "y": 675.49,
       "tone": 4
     },
     "equation:m.2.5": {
-      "line": 347,
+      "line": 349,
       "page": 14,
       "y": 274.92,
       "tone": 4
     },
     "equation:m.2.6": {
-      "line": 368,
+      "line": 370,
       "page": 15,
       "y": 109.59,
       "tone": 4
     },
     "equation:m.2.7": {
-      "line": 372,
+      "line": 374,
       "page": 15,
       "y": 228.74,
       "tone": 4
     },
     "equation:m.2.8": {
-      "line": 377,
+      "line": 379,
       "page": 15,
       "y": 310.12,
       "tone": 4
     },
     "equation:m.2.9": {
-      "line": 385,
+      "line": 387,
       "page": 15,
       "y": 432.24,
       "tone": 4
     },
     "equation:m.3.1": {
-      "line": 679,
+      "line": 681,
       "page": 25,
       "y": 217.6,
       "tone": 6
     },
     "equation:m.3.2": {
-      "line": 685,
+      "line": 687,
       "page": 25,
       "y": 361.35,
       "tone": 6
     },
     "equation:m.3.3": {
-      "line": 690,
+      "line": 692,
       "page": 25,
       "y": 459.56,
       "tone": 6
     },
     "equation:m.3.4": {
-      "line": 694,
+      "line": 696,
       "page": 25,
       "y": 580.42,
       "tone": 6
     },
     "equation:m.3.5": {
-      "line": 699,
+      "line": 701,
       "page": 26,
       "y": 107.4,
       "tone": 6
     },
     "equation:m.3.6": {
-      "line": 702,
+      "line": 704,
       "page": 26,
       "y": 189.61,
       "tone": 6
     },
     "equation:m.3.7": {
-      "line": 710,
+      "line": 712,
       "page": 26,
       "y": 441.23,
       "tone": 6
     },
     "equation:m.3.8": {
-      "line": 712,
+      "line": 714,
       "page": 26,
       "y": 515.05,
       "tone": 6
     },
     "equation:m.4.1": {
-      "line": 760,
+      "line": 762,
       "tone": 7
     },
     "equation:m.4.10": {
-      "line": 835,
+      "line": 837,
       "page": 30,
       "y": 189.76,
       "tone": 7
     },
     "equation:m.4.11": {
-      "line": 839,
+      "line": 841,
       "page": 30,
       "y": 268.11,
       "tone": 7
     },
     "equation:m.4.12": {
-      "line": 842,
+      "line": 844,
       "page": 30,
       "y": 303.08,
       "tone": 7
     },
     "equation:m.4.2": {
-      "line": 763,
+      "line": 765,
       "page": 28,
       "y": 205.76,
       "tone": 7
     },
     "equation:m.4.3": {
-      "line": 765,
+      "line": 767,
       "page": 28,
       "y": 266.82,
       "tone": 7
     },
     "equation:m.4.4": {
-      "line": 774,
+      "line": 776,
       "page": 28,
       "y": 412.89,
       "tone": 7
     },
     "equation:m.4.5": {
-      "line": 781,
+      "line": 783,
       "page": 28,
       "y": 561.67,
       "tone": 7
     },
     "equation:m.4.6": {
-      "line": 785,
+      "line": 787,
       "page": 28,
       "y": 659.99,
       "tone": 7
     },
     "equation:m.4.7": {
-      "line": 809,
+      "line": 811,
       "page": 29,
       "y": 372.91,
       "tone": 7
     },
     "equation:m.4.8": {
-      "line": 814,
+      "line": 816,
       "page": 29,
       "y": 437.39,
       "tone": 7
     },
     "equation:m.4.9": {
-      "line": 828,
+      "line": 830,
       "page": 29,
       "y": 632.43,
       "tone": 7
     },
     "equation:m.5.1": {
-      "line": 871,
+      "line": 873,
       "page": 31,
       "y": 384.04,
       "tone": 10
     },
     "equation:m.5.10": {
-      "line": 929,
+      "line": 931,
       "page": 33,
       "y": 555.56,
       "tone": 10
     },
     "equation:m.5.11": {
-      "line": 938,
+      "line": 940,
       "page": 33,
       "y": 618.38,
       "tone": 12
     },
     "equation:m.5.12": {
-      "line": 944,
+      "line": 946,
       "page": 34,
       "y": 104.33,
       "tone": 12
     },
     "equation:m.5.13": {
-      "line": 949,
+      "line": 951,
       "page": 34,
       "y": 185.84,
       "tone": 12
     },
     "equation:m.5.14": {
-      "line": 951,
+      "line": 953,
       "page": 34,
       "y": 276.46,
       "tone": 12
     },
     "equation:m.5.15": {
-      "line": 962,
+      "line": 964,
       "page": 34,
       "y": 415.65,
       "tone": 11
     },
     "equation:m.5.16": {
-      "line": 964,
+      "line": 966,
       "page": 34,
       "y": 463.98,
       "tone": 11
     },
     "equation:m.5.17": {
-      "line": 966,
+      "line": 968,
       "page": 34,
       "y": 498.95,
       "tone": 11
     },
     "equation:m.5.18": {
-      "line": 972,
+      "line": 974,
       "page": 34,
       "y": 668.03,
       "tone": 11
     },
     "equation:m.5.19": {
-      "line": 977,
+      "line": 979,
       "page": 35,
       "y": 90.65,
       "tone": 11
     },
     "equation:m.5.2": {
-      "line": 873,
+      "line": 875,
       "page": 31,
       "y": 470.81,
       "tone": 10
     },
     "equation:m.5.20": {
-      "line": 982,
+      "line": 984,
       "page": 35,
       "y": 154.52,
       "tone": 11
     },
     "equation:m.5.21": {
-      "line": 987,
+      "line": 989,
       "page": 35,
       "y": 203.6,
       "tone": 11
     },
     "equation:m.5.22": {
-      "line": 992,
+      "line": 994,
       "page": 35,
       "y": 240.26,
       "tone": 11
     },
     "equation:m.5.23": {
-      "line": 1005,
+      "line": 1007,
       "page": 35,
       "y": 489.0,
       "tone": 11
     },
     "equation:m.5.24": {
-      "line": 1023,
+      "line": 1025,
       "page": 36,
       "y": 254.93,
       "tone": 11
     },
     "equation:m.5.25": {
-      "line": 1043,
+      "line": 1045,
       "page": 36,
       "y": 605.85,
       "tone": 11
     },
     "equation:m.5.26": {
-      "line": 1052,
+      "line": 1054,
       "page": 37,
       "y": 162.53,
       "tone": 11
     },
     "equation:m.5.27": {
-      "line": 1055,
+      "line": 1057,
       "page": 37,
       "y": 216.59,
       "tone": 11
     },
     "equation:m.5.28": {
-      "line": 1057,
+      "line": 1059,
       "page": 37,
       "y": 274.48,
       "tone": 11
     },
     "equation:m.5.29": {
-      "line": 1100,
+      "line": 1102,
       "page": 38,
       "y": 196.84,
       "tone": 11
     },
     "equation:m.5.3": {
-      "line": 878,
+      "line": 880,
       "page": 31,
       "y": 532.36,
       "tone": 10
     },
     "equation:m.5.30": {
-      "line": 1102,
+      "line": 1104,
       "page": 38,
       "y": 262.01,
       "tone": 11
     },
     "equation:m.5.31": {
-      "line": 1128,
+      "line": 1130,
       "page": 39,
       "y": 136.71,
       "tone": 11
     },
     "equation:m.5.32": {
-      "line": 1132,
+      "line": 1134,
       "page": 39,
       "y": 172.84,
       "tone": 11
     },
     "equation:m.5.33": {
-      "line": 1142,
+      "line": 1144,
       "page": 39,
       "y": 274.26,
       "tone": 11
     },
     "equation:m.5.34": {
-      "line": 1153,
+      "line": 1155,
       "page": 39,
       "y": 590.87,
       "tone": 11
     },
     "equation:m.5.35": {
-      "line": 1155,
+      "line": 1157,
       "page": 39,
       "y": 609.97,
       "tone": 11
     },
     "equation:m.5.36": {
-      "line": 1157,
+      "line": 1159,
       "page": 39,
       "y": 629.06,
       "tone": 11
     },
     "equation:m.5.37": {
-      "line": 1161,
+      "line": 1163,
       "page": 39,
       "y": 689.27,
       "tone": 11
     },
     "equation:m.5.38": {
-      "line": 1163,
+      "line": 1165,
       "page": 40,
       "y": 91.42,
       "tone": 11
     },
     "equation:m.5.39": {
-      "line": 1172,
+      "line": 1174,
       "page": 40,
       "y": 153.21,
       "tone": 11
     },
     "equation:m.5.4": {
-      "line": 884,
+      "line": 886,
       "page": 31,
       "y": 655.62,
       "tone": 10
     },
     "equation:m.5.40": {
-      "line": 1177,
+      "line": 1179,
       "page": 40,
       "y": 250.2,
       "tone": 11
     },
     "equation:m.5.41": {
-      "line": 1184,
+      "line": 1186,
       "page": 40,
       "y": 444.15,
       "tone": 11
     },
     "equation:m.5.42": {
-      "line": 1194,
+      "line": 1196,
       "page": 40,
       "y": 629.93,
       "tone": 11
     },
     "equation:m.5.43": {
-      "line": 1215,
+      "line": 1217,
       "page": 41,
       "y": 651.99,
       "tone": 9
     },
     "equation:m.5.44": {
-      "line": 1223,
+      "line": 1225,
       "page": 42,
       "y": 118.78,
       "tone": 9
     },
     "equation:m.5.45": {
-      "line": 1226,
+      "line": 1228,
       "page": 42,
       "y": 150.74,
       "tone": 9
     },
     "equation:m.5.46": {
-      "line": 1236,
+      "line": 1238,
       "page": 42,
       "y": 457.25,
       "tone": 9
     },
     "equation:m.5.47": {
-      "line": 1239,
+      "line": 1241,
       "page": 42,
       "y": 494.01,
       "tone": 9
     },
     "equation:m.5.48": {
-      "line": 1249,
+      "line": 1251,
       "page": 42,
       "y": 538.97,
       "tone": 9
     },
     "equation:m.5.49": {
-      "line": 1260,
+      "line": 1262,
       "page": 43,
       "y": 195.02,
       "tone": 8
     },
     "equation:m.5.5": {
-      "line": 892,
+      "line": 894,
       "page": 32,
       "y": 135.57,
       "tone": 10
     },
     "equation:m.5.50": {
-      "line": 1265,
+      "line": 1267,
       "page": 43,
       "y": 230.75,
       "tone": 8
     },
     "equation:m.5.51": {
-      "line": 1274,
+      "line": 1276,
       "page": 43,
       "y": 286.23,
       "tone": 8
     },
     "equation:m.5.52": {
-      "line": 1285,
+      "line": 1287,
       "page": 43,
       "y": 573.45,
       "tone": 8
     },
     "equation:m.5.53": {
-      "line": 1297,
+      "line": 1299,
       "page": 44,
       "y": 382.03,
       "tone": 8
     },
     "equation:m.5.54": {
-      "line": 1305,
+      "line": 1307,
       "page": 44,
       "y": 573.42
     },
     "equation:m.5.55": {
-      "line": 1324,
+      "line": 1326,
       "page": 45,
       "y": 316.54,
       "tone": 10
     },
     "equation:m.5.56": {
-      "line": 1328,
+      "line": 1330,
       "tone": 10
     },
     "equation:m.5.57": {
-      "line": 1331,
+      "line": 1333,
       "page": 45,
       "y": 417.45,
       "tone": 10
     },
     "equation:m.5.58": {
-      "line": 1337,
+      "line": 1339,
       "page": 45,
       "y": 493.26,
       "tone": 10
     },
     "equation:m.5.59": {
-      "line": 1340,
+      "line": 1342,
       "page": 45,
       "y": 570.96,
       "tone": 10
     },
     "equation:m.5.6": {
-      "line": 896,
+      "line": 898,
       "page": 32,
       "y": 346.91,
       "tone": 10
     },
     "equation:m.5.7": {
-      "line": 911,
+      "line": 913,
       "page": 32,
       "y": 706.78,
       "tone": 10
     },
     "equation:m.5.8": {
-      "line": 914,
+      "line": 916,
       "page": 33,
       "y": 90.89,
       "tone": 10
     },
     "equation:m.5.9": {
-      "line": 922,
+      "line": 924,
       "page": 33,
       "y": 334.58,
       "tone": 10
     },
     "equation:m.6.1": {
-      "line": 1374,
+      "line": 1376,
       "page": 46,
       "y": 396.25,
       "tone": 3
     },
     "equation:m.6.2": {
-      "line": 1377,
+      "line": 1379,
       "page": 46,
       "y": 470.07,
       "tone": 3
     },
     "equation:m.6.3": {
-      "line": 1381,
+      "line": 1383,
       "page": 46,
       "y": 518.79,
       "tone": 3
     },
     "equation:m.6.4": {
-      "line": 1383,
+      "line": 1385,
       "page": 46,
       "y": 606.28,
       "tone": 3
     },
     "equation:m.6.5": {
-      "line": 1399,
+      "line": 1401,
       "page": 47,
       "y": 312.53,
       "tone": 3
     },
     "equation:m.6.6": {
-      "line": 1407,
+      "line": 1409,
       "page": 47,
       "y": 539.55,
       "tone": 3
     },
     "equation:m.6.7": {
-      "line": 1413,
+      "line": 1415,
       "page": 48,
       "y": 96.71,
       "tone": 3
     },
     "equation:m.6.8": {
-      "line": 1419,
+      "line": 1421,
       "page": 48,
       "y": 207.35,
       "tone": 3
     },
     "equation:m.7.1": {
-      "line": 1437,
+      "line": 1439,
       "page": 48,
       "y": 449.16,
       "tone": 3
     },
     "equation:m.7.10": {
-      "line": 1528,
+      "line": 1530,
       "page": 51,
       "y": 478.46,
       "tone": 3
     },
     "equation:m.7.11": {
-      "line": 1535,
+      "line": 1537,
       "page": 51,
       "y": 596.94,
       "tone": 3
     },
     "equation:m.7.12": {
-      "line": 1541,
+      "line": 1543,
       "page": 51,
       "y": 710.08,
       "tone": 3
     },
     "equation:m.7.2": {
-      "line": 1443,
+      "line": 1445,
       "page": 48,
       "y": 648.62,
       "tone": 3
     },
     "equation:m.7.3": {
-      "line": 1462,
+      "line": 1464,
       "page": 49,
       "y": 254.51,
       "tone": 3
     },
     "equation:m.7.4": {
-      "line": 1468,
+      "line": 1470,
       "page": 49,
       "y": 312.85,
       "tone": 3
     },
     "equation:m.7.5": {
-      "line": 1482,
+      "line": 1484,
       "page": 49,
       "y": 560.55,
       "tone": 3
     },
     "equation:m.7.6": {
-      "line": 1486,
+      "line": 1488,
       "page": 49,
       "y": 628.62,
       "tone": 3
     },
     "equation:m.7.7": {
-      "line": 1490,
+      "line": 1492,
       "page": 50,
       "y": 109.15,
       "tone": 3
     },
     "equation:m.7.8": {
-      "line": 1494,
+      "line": 1496,
       "page": 50,
       "y": 224.72,
       "tone": 3
     },
     "equation:m.7.9": {
-      "line": 1519,
+      "line": 1521,
       "page": 51,
       "y": 184.89,
       "tone": 3
     },
     "equation:m.8.1": {
-      "line": 1601,
+      "line": 1603,
       "page": 53,
       "y": 595.31,
       "tone": 2
     },
     "equation:m.8.2": {
-      "line": 1607,
+      "line": 1609,
       "page": 54,
       "y": 105.96,
       "tone": 2
     },
     "equation:m.a.1": {
-      "line": 1669,
+      "line": 1671,
       "page": 56,
       "y": 325.06,
       "tone": 7
     },
     "equation:m.a.2": {
-      "line": 1672,
+      "line": 1674,
       "page": 56,
       "y": 348.52,
       "tone": 7
     },
     "equation:m.a.3": {
-      "line": 1677,
+      "line": 1679,
       "page": 56,
       "y": 471.1,
       "tone": 7
     },
     "equation:m.a.4": {
-      "line": 1692,
+      "line": 1694,
       "page": 57,
       "y": 178.65,
       "tone": 7
     },
     "equation:m.a.5": {
-      "line": 1696,
+      "line": 1698,
       "page": 57,
       "y": 227.56,
       "tone": 7
     },
     "equation:m.a.6": {
-      "line": 1710,
+      "line": 1712,
       "page": 57,
       "y": 533.13,
       "tone": 7
     },
     "equation:m.a.7": {
-      "line": 1716,
+      "line": 1718,
       "page": 58,
       "y": 109.33,
       "tone": 7
     },
     "equation:m.a.8": {
-      "line": 1732,
+      "line": 1734,
       "page": 58,
       "y": 531.47,
       "tone": 7
     },
     "equation:m.a.9": {
-      "line": 1734,
+      "line": 1736,
       "page": 58,
       "y": 618.63,
       "tone": 7
     },
     "equation:m.b.1": {
-      "line": 1752,
+      "line": 1754,
       "page": 59,
       "y": 403.96,
       "tone": 13
     },
     "equation:m.b.2": {
-      "line": 1755,
+      "line": 1757,
       "page": 59,
       "y": 454.02,
       "tone": 13
     },
     "equation:m.d.1": {
-      "line": 1792,
+      "line": 1794,
       "page": 60,
       "y": 452.43,
       "tone": 13
     },
     "equation:m.d.2": {
-      "line": 1801,
+      "line": 1803,
       "tone": 13
     },
     "equation:m.d.3": {
-      "line": 1808,
+      "line": 1810,
       "page": 60,
       "y": 661.22,
       "tone": 13
     },
     "equation:m.d.4": {
-      "line": 1810,
+      "line": 1812,
       "page": 60,
       "y": 687.82,
       "tone": 13
     },
     "equation:m.d.5": {
-      "line": 1815,
+      "line": 1817,
       "page": 61,
       "y": 86.12,
       "tone": 13
     },
     "equation:m.d.6": {
-      "line": 1823,
+      "line": 1825,
       "page": 61,
       "y": 265.88,
       "tone": 13
     },
     "equation:m.d.7": {
-      "line": 1840,
+      "line": 1842,
       "page": 62,
       "y": 142.73,
       "tone": 13
     },
     "figure:1": {
-      "line": 100,
+      "line": 102,
       "page": 4,
-      "y": 460.48
+      "y": 486.39
     },
     "figure:2": {
-      "line": 161,
-      "page": 6,
-      "y": 632.26
+      "line": 163,
+      "page": 7,
+      "y": 221.85
     },
     "figure:3": {
-      "line": 182,
+      "line": 184,
       "page": 8,
       "y": 251.76
     },
     "figure:4": {
-      "line": 202,
+      "line": 204,
       "page": 9,
-      "y": 305.22
+      "y": 320.95
     },
     "figure:m.1": {
-      "line": 100,
+      "line": 102,
       "page": 4,
-      "y": 460.48
+      "y": 486.39
     },
     "figure:m.2": {
-      "line": 161,
-      "page": 6,
-      "y": 632.26
+      "line": 163,
+      "page": 7,
+      "y": 221.85
     },
     "figure:m.3": {
-      "line": 182,
+      "line": 184,
       "page": 8,
       "y": 251.76
     },
     "figure:m.4": {
-      "line": 202,
+      "line": 204,
       "page": 9,
-      "y": 305.22
+      "y": 320.95
     },
     "lemma:1.2": {
-      "line": 2023,
+      "line": 2027,
       "tone": 0
     },
     "lemma:2.1": {
-      "line": 273,
+      "line": 275,
       "page": 11,
       "y": 430.35,
       "tone": 5
     },
     "lemma:2.2": {
-      "line": 291,
+      "line": 293,
       "page": 12,
       "y": 214.06,
       "tone": 5
     },
     "lemma:2.3": {
-      "line": 335,
+      "line": 337,
       "page": 14,
       "y": 116.93
     },
     "lemma:2.4": {
-      "line": 388,
+      "line": 390,
       "page": 15,
       "y": 498.76
     },
     "lemma:2.5": {
-      "line": 451,
+      "line": 453,
       "page": 17,
       "y": 498.69,
       "tone": 4
     },
     "lemma:2.6": {
-      "line": 496,
+      "line": 498,
       "page": 19,
       "y": 345.09,
       "tone": 4
     },
     "lemma:2.7": {
-      "line": 532,
+      "line": 534,
       "page": 20,
       "y": 599.7,
       "tone": 4
     },
     "lemma:3.1": {
-      "line": 740,
+      "line": 742,
       "page": 27,
       "y": 423.35,
       "tone": 6
     },
     "lemma:4.1": {
-      "line": 812,
+      "line": 814,
       "page": 29,
       "y": 398.2,
       "tone": 7
     },
     "lemma:5.10": {
-      "line": 1296,
+      "line": 1298,
       "page": 44,
       "y": 348.1
     },
     "lemma:5.3": {
-      "line": 975,
+      "line": 977,
       "page": 35,
       "y": 71.6,
       "tone": 11
     },
     "lemma:5.5": {
-      "line": 1127,
+      "line": 1129,
       "page": 39,
       "y": 103.98,
       "tone": 11
     },
     "lemma:5.7": {
-      "line": 1220,
+      "line": 1222,
       "page": 42,
       "y": 73.17
     },
     "lemma:5.8": {
-      "line": 1234,
+      "line": 1236,
       "page": 42,
       "y": 438.64
     },
     "lemma:5.9": {
-      "line": 1259,
+      "line": 1261,
       "page": 43,
       "y": 174.71
     },
     "lemma:6.1": {
-      "line": 1386,
+      "line": 1388,
       "page": 46,
       "y": 654.57,
       "tone": 3
     },
     "lemma:a.2": {
-      "line": 1691,
+      "line": 1693,
       "page": 57,
       "y": 143.89,
       "tone": 7
     },
     "lemma:b.1": {
-      "line": 1751,
+      "line": 1753,
       "page": 59,
       "y": 344.58,
       "tone": 13
     },
     "lemma:d.1": {
-      "line": 1804,
+      "line": 1806,
       "page": 60,
       "y": 640.43,
       "tone": 13
     },
     "lemma:d.2": {
-      "line": 1826,
+      "line": 1828,
       "page": 61,
       "y": 327.12,
       "tone": 13
     },
     "lemma:d.3": {
-      "line": 1839,
+      "line": 1841,
       "page": 61,
       "y": 609.19,
       "tone": 13
     },
     "lemma:m.1.3": {
-      "line": 252,
+      "line": 254,
       "page": 11,
       "y": 200.58,
       "tone": 3
     },
     "lemma:m.2.1": {
-      "line": 273,
+      "line": 275,
       "page": 11,
       "y": 430.35,
       "tone": 5
     },
     "lemma:m.2.2": {
-      "line": 291,
+      "line": 293,
       "page": 12,
       "y": 214.06,
       "tone": 5
     },
     "lemma:m.2.3": {
-      "line": 335,
+      "line": 337,
       "page": 14,
       "y": 116.93
     },
     "lemma:m.2.4": {
-      "line": 388,
+      "line": 390,
       "page": 15,
       "y": 498.76
     },
     "lemma:m.2.5": {
-      "line": 451,
+      "line": 453,
       "page": 17,
       "y": 498.69,
       "tone": 4
     },
     "lemma:m.2.6": {
-      "line": 496,
+      "line": 498,
       "page": 19,
       "y": 345.09,
       "tone": 4
     },
     "lemma:m.2.7": {
-      "line": 532,
+      "line": 534,
       "page": 20,
       "y": 599.7,
       "tone": 4
     },
     "lemma:m.3.1": {
-      "line": 740,
+      "line": 742,
       "page": 27,
       "y": 423.35,
       "tone": 6
     },
     "lemma:m.4.1": {
-      "line": 812,
+      "line": 814,
       "page": 29,
       "y": 398.2,
       "tone": 7
     },
     "lemma:m.5.10": {
-      "line": 1296,
+      "line": 1298,
       "page": 44,
       "y": 348.1
     },
     "lemma:m.5.3": {
-      "line": 975,
+      "line": 977,
       "page": 35,
       "y": 71.6,
       "tone": 11
     },
     "lemma:m.5.5": {
-      "line": 1127,
+      "line": 1129,
       "page": 39,
       "y": 103.98,
       "tone": 11
     },
     "lemma:m.5.7": {
-      "line": 1220,
+      "line": 1222,
       "page": 42,
       "y": 73.17
     },
     "lemma:m.5.8": {
-      "line": 1234,
+      "line": 1236,
       "page": 42,
       "y": 438.64
     },
     "lemma:m.5.9": {
-      "line": 1259,
+      "line": 1261,
       "page": 43,
       "y": 174.71
     },
     "lemma:m.6.1": {
-      "line": 1386,
+      "line": 1388,
       "page": 46,
       "y": 654.57,
       "tone": 3
     },
     "lemma:m.a.2": {
-      "line": 1691,
+      "line": 1693,
       "page": 57,
       "y": 143.89,
       "tone": 7
     },
     "lemma:m.b.1": {
-      "line": 1751,
+      "line": 1753,
       "page": 59,
       "y": 344.58,
       "tone": 13
     },
     "lemma:m.d.1": {
-      "line": 1804,
+      "line": 1806,
       "page": 60,
       "y": 640.43,
       "tone": 13
     },
     "lemma:m.d.2": {
-      "line": 1826,
+      "line": 1828,
       "page": 61,
       "y": 327.12,
       "tone": 13
     },
     "lemma:m.d.3": {
-      "line": 1839,
+      "line": 1841,
       "page": 61,
       "y": 609.19,
       "tone": 13
     },
     "proposition:2.8": {
-      "line": 594,
+      "line": 596,
       "page": 22,
       "y": 515.87,
       "tone": 4
     },
     "proposition:5.1": {
-      "line": 909,
+      "line": 911,
       "page": 32,
       "y": 640.05
     },
     "proposition:5.11": {
-      "line": 1321,
+      "line": 1323,
       "page": 45,
       "y": 295.95,
       "tone": 10
     },
     "proposition:5.2": {
-      "line": 943,
+      "line": 945,
       "page": 34,
       "y": 71.6,
       "tone": 12
     },
     "proposition:5.4": {
-      "line": 1097,
+      "line": 1099,
       "page": 38,
       "y": 103.98,
       "tone": 11
     },
     "proposition:8.1": {
-      "line": 1578,
+      "line": 1580,
       "page": 53,
       "y": 92.07
     },
     "proposition:8.2": {
-      "line": 1592,
+      "line": 1594,
       "page": 53,
       "y": 400.18,
       "tone": 2
     },
     "proposition:8.4": {
-      "line": 1625,
+      "line": 1627,
       "page": 54,
       "y": 368.46,
       "tone": 2
     },
     "proposition:m.2.8": {
-      "line": 594,
+      "line": 596,
       "page": 22,
       "y": 515.87,
       "tone": 4
     },
     "proposition:m.5.1": {
-      "line": 909,
+      "line": 911,
       "page": 32,
       "y": 640.05
     },
     "proposition:m.5.11": {
-      "line": 1321,
+      "line": 1323,
       "page": 45,
       "y": 295.95,
       "tone": 10
     },
     "proposition:m.5.2": {
-      "line": 943,
+      "line": 945,
       "page": 34,
       "y": 71.6,
       "tone": 12
     },
     "proposition:m.5.4": {
-      "line": 1097,
+      "line": 1099,
       "page": 38,
       "y": 103.98,
       "tone": 11
     },
     "proposition:m.8.1": {
-      "line": 1578,
+      "line": 1580,
       "page": 53,
       "y": 92.07
     },
     "proposition:m.8.2": {
-      "line": 1592,
+      "line": 1594,
       "page": 53,
       "y": 400.18,
       "tone": 2
     },
     "proposition:m.8.4": {
-      "line": 1625,
+      "line": 1627,
       "page": 54,
       "y": 368.46,
       "tone": 2
     },
     "remark:1.2": {
-      "line": 60,
+      "line": 62,
       "page": 2,
-      "y": 404.85
+      "y": 430.75
     },
     "remark:m.1.2": {
-      "line": 60,
+      "line": 62,
       "page": 2,
-      "y": 404.85
+      "y": 430.75
     },
     "section:1": {
       "line": 33,
@@ -2313,275 +2313,275 @@
       "y": 394.38
     },
     "section:1.1": {
-      "line": 64,
+      "line": 66,
       "page": 2,
-      "y": 448.61
+      "y": 474.51
     },
     "section:1.2": {
-      "line": 108,
+      "line": 110,
       "page": 5,
-      "y": 105.55
+      "y": 131.45
     },
     "section:1.3": {
-      "line": 172,
+      "line": 174,
       "page": 7,
-      "y": 363.41
+      "y": 386.51
     },
     "section:1.4": {
-      "line": 206,
+      "line": 208,
       "page": 9,
-      "y": 385.85
+      "y": 404.36
     },
     "section:1.5": {
-      "line": 228,
+      "line": 230,
       "page": 10,
-      "y": 502.21,
+      "y": 528.11,
       "tone": 3
     },
     "section:2": {
-      "line": 261,
+      "line": 263,
       "page": 11,
       "y": 287.86
     },
     "section:2.1": {
-      "line": 267,
+      "line": 269,
       "page": 11,
       "y": 307.28,
       "tone": 5
     },
     "section:2.1.1": {
-      "line": 287,
+      "line": 289,
       "page": 12,
       "y": 144.4,
       "tone": 5
     },
     "section:2.2": {
-      "line": 305,
+      "line": 307,
       "page": 12,
       "y": 469.01
     },
     "section:2.2.1": {
-      "line": 314,
+      "line": 316,
       "page": 13,
       "y": 73.17
     },
     "section:2.2.2": {
-      "line": 442,
+      "line": 444,
       "page": 17,
       "y": 257.34,
       "tone": 4
     },
     "section:2.2.3": {
-      "line": 492,
+      "line": 494,
       "page": 19,
       "y": 236.58,
       "tone": 4
     },
     "section:2.2.4": {
-      "line": 525,
+      "line": 527,
       "page": 20,
       "y": 428.99,
       "tone": 4
     },
     "section:2.2.5": {
-      "line": 590,
+      "line": 592,
       "page": 22,
       "y": 431.68,
       "tone": 4
     },
     "section:3": {
-      "line": 659,
+      "line": 661,
       "page": 24,
       "y": 451.94,
       "tone": 6
     },
     "section:3.1": {
-      "line": 667,
+      "line": 669,
       "page": 24,
       "y": 555.55,
       "tone": 6
     },
     "section:3.2": {
-      "line": 736,
+      "line": 738,
       "page": 27,
       "y": 290.61,
       "tone": 6
     },
     "section:4": {
-      "line": 749,
+      "line": 751,
       "page": 27,
       "y": 625.29,
       "tone": 7
     },
     "section:4.1": {
-      "line": 770,
+      "line": 772,
       "page": 28,
       "y": 367.45,
       "tone": 7
     },
     "section:4.2": {
-      "line": 790,
+      "line": 792,
       "page": 29,
       "y": 73.17,
       "tone": 7
     },
     "section:4.3": {
-      "line": 824,
+      "line": 826,
       "page": 29,
       "y": 530.62,
       "tone": 7
     },
     "section:5": {
-      "line": 854,
+      "line": 856,
       "page": 30,
       "y": 605.7
     },
     "section:5.1": {
-      "line": 865,
+      "line": 867,
       "page": 31,
       "y": 261.41,
       "tone": 10
     },
     "section:5.2": {
-      "line": 903,
+      "line": 905,
       "page": 32,
       "y": 490.33
     },
     "section:5.3": {
-      "line": 934,
+      "line": 936,
       "page": 33,
       "y": 574.99,
       "tone": 12
     },
     "section:5.4": {
-      "line": 956,
+      "line": 958,
       "page": 34,
       "y": 346.36,
       "tone": 11
     },
     "section:5.5": {
-      "line": 1032,
+      "line": 1034,
       "page": 36,
       "y": 391.17,
       "tone": 11
     },
     "section:5.5.1": {
-      "line": 1039,
+      "line": 1041,
       "page": 36,
       "y": 574.55,
       "tone": 11
     },
     "section:5.5.2": {
-      "line": 1123,
+      "line": 1125,
       "page": 39,
       "y": 73.17,
       "tone": 11
     },
     "section:5.6": {
-      "line": 1209,
+      "line": 1211,
       "page": 41,
       "y": 417.0
     },
     "section:5.7": {
-      "line": 1317,
+      "line": 1319,
       "page": 45,
       "y": 187.44,
       "tone": 10
     },
     "section:6": {
-      "line": 1363,
+      "line": 1365,
       "page": 46,
       "y": 301.06
     },
     "section:6.1": {
-      "line": 1371,
+      "line": 1373,
       "page": 46,
       "y": 377.2,
       "tone": 3
     },
     "section:6.2": {
-      "line": 1396,
+      "line": 1398,
       "page": 47,
       "y": 243.24
     },
     "section:7": {
-      "line": 1427,
+      "line": 1429,
       "page": 48,
       "y": 301.17,
       "tone": 3
     },
     "section:7.1": {
-      "line": 1479,
+      "line": 1481,
       "page": 49,
       "y": 517.16,
       "tone": 3
     },
     "section:7.2": {
-      "line": 1501,
+      "line": 1503,
       "page": 50,
       "y": 302.01,
       "tone": 3
     },
     "section:8": {
-      "line": 1566,
+      "line": 1568,
       "page": 52,
       "y": 577.58
     },
     "section:8.1": {
-      "line": 1574,
+      "line": 1576,
       "page": 53,
       "y": 73.17
     },
     "section:8.2": {
-      "line": 1588,
+      "line": 1590,
       "page": 53,
       "y": 382.33,
       "tone": 2
     },
     "section:8.3": {
-      "line": 1621,
+      "line": 1623,
       "page": 54,
       "y": 350.6,
       "tone": 2
     },
     "section:8.4": {
-      "line": 1639,
+      "line": 1641,
       "page": 55,
       "y": 146.02,
       "tone": 2
     },
     "section:a": {
-      "line": 1662,
+      "line": 1664,
       "page": 56,
       "y": 196.34,
       "tone": 7
     },
     "section:a.1": {
-      "line": 1687,
+      "line": 1689,
       "page": 57,
       "y": 71.6,
       "tone": 7
     },
     "section:a.2": {
-      "line": 1729,
+      "line": 1731,
       "page": 58,
       "y": 467.71,
       "tone": 7
     },
     "section:b": {
-      "line": 1745,
+      "line": 1747,
       "page": 59,
       "y": 240.7,
       "tone": 13
     },
     "section:c": {
-      "line": 1767,
+      "line": 1769,
       "page": 60,
       "y": 73.17,
       "tone": 13
     },
     "section:d": {
-      "line": 1783,
+      "line": 1785,
       "page": 60,
       "y": 308.71,
       "tone": 13
@@ -2592,299 +2592,299 @@
       "y": 394.38
     },
     "section:m.1.1": {
-      "line": 64,
+      "line": 66,
       "page": 2,
-      "y": 448.61
+      "y": 474.51
     },
     "section:m.1.2": {
-      "line": 108,
+      "line": 110,
       "page": 5,
-      "y": 105.55
+      "y": 131.45
     },
     "section:m.1.3": {
-      "line": 172,
+      "line": 174,
       "page": 7,
-      "y": 363.41
+      "y": 386.51
     },
     "section:m.1.4": {
-      "line": 206,
+      "line": 208,
       "page": 9,
-      "y": 385.85
+      "y": 404.36
     },
     "section:m.1.5": {
-      "line": 228,
+      "line": 230,
       "page": 10,
-      "y": 502.21,
+      "y": 528.11,
       "tone": 3
     },
     "section:m.2": {
-      "line": 261,
+      "line": 263,
       "page": 11,
       "y": 287.86
     },
     "section:m.2.1": {
-      "line": 267,
+      "line": 269,
       "page": 11,
       "y": 307.28,
       "tone": 5
     },
     "section:m.2.1.1": {
-      "line": 287,
+      "line": 289,
       "page": 12,
       "y": 144.4,
       "tone": 5
     },
     "section:m.2.2": {
-      "line": 305,
+      "line": 307,
       "page": 12,
       "y": 469.01
     },
     "section:m.2.2.1": {
-      "line": 314,
+      "line": 316,
       "page": 13,
       "y": 73.17
     },
     "section:m.2.2.2": {
-      "line": 442,
+      "line": 444,
       "page": 17,
       "y": 257.34,
       "tone": 4
     },
     "section:m.2.2.3": {
-      "line": 492,
+      "line": 494,
       "page": 19,
       "y": 236.58,
       "tone": 4
     },
     "section:m.2.2.4": {
-      "line": 525,
+      "line": 527,
       "page": 20,
       "y": 428.99,
       "tone": 4
     },
     "section:m.2.2.5": {
-      "line": 590,
+      "line": 592,
       "page": 22,
       "y": 431.68,
       "tone": 4
     },
     "section:m.3": {
-      "line": 659,
+      "line": 661,
       "page": 24,
       "y": 451.94,
       "tone": 6
     },
     "section:m.3.1": {
-      "line": 667,
+      "line": 669,
       "page": 24,
       "y": 555.55,
       "tone": 6
     },
     "section:m.3.2": {
-      "line": 736,
+      "line": 738,
       "page": 27,
       "y": 290.61,
       "tone": 6
     },
     "section:m.4": {
-      "line": 749,
+      "line": 751,
       "page": 27,
       "y": 625.29,
       "tone": 7
     },
     "section:m.4.1": {
-      "line": 770,
+      "line": 772,
       "page": 28,
       "y": 367.45,
       "tone": 7
     },
     "section:m.4.2": {
-      "line": 790,
+      "line": 792,
       "page": 29,
       "y": 73.17,
       "tone": 7
     },
     "section:m.4.3": {
-      "line": 824,
+      "line": 826,
       "page": 29,
       "y": 530.62,
       "tone": 7
     },
     "section:m.5": {
-      "line": 854,
+      "line": 856,
       "page": 30,
       "y": 605.7
     },
     "section:m.5.1": {
-      "line": 865,
+      "line": 867,
       "page": 31,
       "y": 261.41,
       "tone": 10
     },
     "section:m.5.2": {
-      "line": 903,
+      "line": 905,
       "page": 32,
       "y": 490.33
     },
     "section:m.5.3": {
-      "line": 934,
+      "line": 936,
       "page": 33,
       "y": 574.99,
       "tone": 12
     },
     "section:m.5.4": {
-      "line": 956,
+      "line": 958,
       "page": 34,
       "y": 346.36,
       "tone": 11
     },
     "section:m.5.5": {
-      "line": 1032,
+      "line": 1034,
       "page": 36,
       "y": 391.17,
       "tone": 11
     },
     "section:m.5.5.1": {
-      "line": 1039,
+      "line": 1041,
       "page": 36,
       "y": 574.55,
       "tone": 11
     },
     "section:m.5.5.2": {
-      "line": 1123,
+      "line": 1125,
       "page": 39,
       "y": 73.17,
       "tone": 11
     },
     "section:m.5.6": {
-      "line": 1209,
+      "line": 1211,
       "page": 41,
       "y": 417.0
     },
     "section:m.5.7": {
-      "line": 1317,
+      "line": 1319,
       "page": 45,
       "y": 187.44,
       "tone": 10
     },
     "section:m.6": {
-      "line": 1363,
+      "line": 1365,
       "page": 46,
       "y": 301.06
     },
     "section:m.6.1": {
-      "line": 1371,
+      "line": 1373,
       "page": 46,
       "y": 377.2,
       "tone": 3
     },
     "section:m.6.2": {
-      "line": 1396,
+      "line": 1398,
       "page": 47,
       "y": 243.24
     },
     "section:m.7": {
-      "line": 1427,
+      "line": 1429,
       "page": 48,
       "y": 301.17,
       "tone": 3
     },
     "section:m.7.1": {
-      "line": 1479,
+      "line": 1481,
       "page": 49,
       "y": 517.16,
       "tone": 3
     },
     "section:m.7.2": {
-      "line": 1501,
+      "line": 1503,
       "page": 50,
       "y": 302.01,
       "tone": 3
     },
     "section:m.8": {
-      "line": 1566,
+      "line": 1568,
       "page": 52,
       "y": 577.58
     },
     "section:m.8.1": {
-      "line": 1574,
+      "line": 1576,
       "page": 53,
       "y": 73.17
     },
     "section:m.8.2": {
-      "line": 1588,
+      "line": 1590,
       "page": 53,
       "y": 382.33,
       "tone": 2
     },
     "section:m.8.3": {
-      "line": 1621,
+      "line": 1623,
       "page": 54,
       "y": 350.6,
       "tone": 2
     },
     "section:m.8.4": {
-      "line": 1639,
+      "line": 1641,
       "page": 55,
       "y": 146.02,
       "tone": 2
     },
     "section:m.a": {
-      "line": 1662,
+      "line": 1664,
       "page": 56,
       "y": 196.34,
       "tone": 7
     },
     "section:m.a.1": {
-      "line": 1687,
+      "line": 1689,
       "page": 57,
       "y": 71.6,
       "tone": 7
     },
     "section:m.a.2": {
-      "line": 1729,
+      "line": 1731,
       "page": 58,
       "y": 467.71,
       "tone": 7
     },
     "section:m.b": {
-      "line": 1745,
+      "line": 1747,
       "page": 59,
       "y": 240.7,
       "tone": 13
     },
     "section:m.c": {
-      "line": 1767,
+      "line": 1769,
       "page": 60,
       "y": 73.17,
       "tone": 13
     },
     "section:m.d": {
-      "line": 1783,
+      "line": 1785,
       "page": 60,
       "y": 308.71,
       "tone": 13
     },
     "theorem:4.2": {
-      "line": 833,
+      "line": 835,
       "page": 30,
       "y": 143.06,
       "tone": 7
     },
     "theorem:5.6": {
-      "line": 1150,
+      "line": 1152,
       "page": 39,
       "y": 556.93,
       "tone": 11
     },
     "theorem:7.1": {
-      "line": 1450,
+      "line": 1452,
       "page": 49,
       "y": 116.93,
       "tone": 3
     },
     "theorem:a.1": {
-      "line": 1675,
+      "line": 1677,
       "page": 56,
       "y": 403.41,
       "tone": 7
@@ -2896,117 +2896,117 @@
       "tone": 1
     },
     "theorem:m.4.2": {
-      "line": 833,
+      "line": 835,
       "page": 30,
       "y": 143.06,
       "tone": 7
     },
     "theorem:m.5.6": {
-      "line": 1150,
+      "line": 1152,
       "page": 39,
       "y": 556.93,
       "tone": 11
     },
     "theorem:m.7.1": {
-      "line": 1450,
+      "line": 1452,
       "page": 49,
       "y": 116.93,
       "tone": 3
     },
     "theorem:m.a.1": {
-      "line": 1675,
+      "line": 1677,
       "page": 56,
       "y": 403.41,
       "tone": 7
     },
     "equation:aux.1.1": {
-      "line": 2020,
+      "line": 2024,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.1.2": {
-      "line": 2025,
+      "line": 2029,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.1.3": {
-      "line": 2032,
+      "line": 2036,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.2.1": {
-      "line": 2056,
+      "line": 2060,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.2.2": {
-      "line": 2061,
+      "line": 2065,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.2.3": {
-      "line": 2076,
+      "line": 2080,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.2.4": {
-      "line": 2093,
+      "line": 2097,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "equation:aux.2.5": {
-      "line": 2099,
+      "line": 2103,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "lemma:5.3:i": {
-      "line": 980,
+      "line": 982,
       "tone": 11
     },
     "lemma:5.3:ii": {
-      "line": 985,
+      "line": 987,
       "tone": 11
     },
     "lemma:5.3:iii": {
-      "line": 990,
+      "line": 992,
       "tone": 11
     },
     "lemma:aux.1.2": {
-      "line": 2023,
+      "line": 2027,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "lemma:aux.1.3": {
-      "line": 2030,
+      "line": 2034,
       "tone": 0,
       "pdfFile": "euler-adapted-auxiliary-v8.pdf"
     },
     "lemma:d.2:c": {
-      "line": 1832,
+      "line": 1834,
       "tone": 13
     },
     "proof-item:7.2.2": {
-      "line": 1509,
+      "line": 1511,
       "tone": 3
     },
     "proof-item:7.2.4": {
-      "line": 1531,
+      "line": 1533,
       "tone": 3
     },
     "theorem:7.1:t1": {
-      "line": 1452,
-      "tone": 3
-    },
-    "theorem:7.1:t2": {
       "line": 1454,
       "tone": 3
     },
-    "theorem:7.1:t3": {
+    "theorem:7.1:t2": {
       "line": 1456,
       "tone": 3
     },
-    "theorem:7.1:t4": {
+    "theorem:7.1:t3": {
       "line": 1458,
+      "tone": 3
+    },
+    "theorem:7.1:t4": {
+      "line": 1460,
       "tone": 3
     }
   }

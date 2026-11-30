@@ -18,18 +18,22 @@
 <body>
   <main class="edition-page">
     <h1>Euler and Navier–Stokes reading editions</h1>
-    <p>Will Cook prepared these independent v9 reading editions with Anthropic’s Claude Code and OpenAI’s Codex. The editions explain the authors’ arguments and provide links from numbered results to corresponding Lean declarations. See the <a href="https://www.youtube.com/watch?v=QIMDizV8u_I">2:12 funnel video</a> for how the editions were made.</p>
+    <p>Will Cook prepared these independent reading editions with Anthropic’s Claude Code and OpenAI’s Codex. The editions explain the authors’ arguments and provide links from numbered results to corresponding Lean declarations. The 30 November 2026 revision adds explanations and passage annotations following review. See the <a href="https://www.youtube.com/watch?v=QIMDizV8u_I">2:12 funnel video</a> for how the editions were made.</p>
     <p>Both sets of authors credit Anthropic for supporting the collaboration behind the original papers.</p>
     <article aria-labelledby="euler">
       <h2 id="euler">Finite-Time Singularity Formation for the Three-Dimensional Euler Equations</h2>
       <p>Original paper by Levent Alpöge, Tristan Buckmaster and Matei P. Coiculescu. The authors report that Anthropic models produced the first draft of the unforced proof and that they developed and revised the argument with Claude and Codex.</p>
-      <p><a href="euler-adapted-v9.pdf">Euler reading edition v9 (PDF, 65 pages)</a></p>
+      <p><a href="../euler/adapted/">Annotated Euler reader</a> · <a href="../euler/pdf/euler-adapted-v10.pdf">Reading edition v10 (PDF, 68 pages)</a> · <a href="../euler/pdf/adapted-edition-marked.pdf">Marked PDF</a> · <a href="../euler/adapted/euler-adapted-v10-tex.zip">TeX source</a></p>
+      <p><a href="euler-adapted-v9.pdf">Previous reading edition (v9 PDF)</a></p>
+      <p><a href="EulerLaunchCoupling.lean">Tilted launch-frame calculation (Lean)</a> · <a href="lean-verification.json">Verification record</a></p>
       <p><a href="https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/manuscript/paper.pdf">Authors’ manuscript</a> · <a href="https://github.com/mcoiculescu/EulerBlowupPublic/tree/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization">Authors’ Lean formalization</a></p>
     </article>
     <article aria-labelledby="navier-stokes">
       <h2 id="navier-stokes">Finite-time blow-up for the Navier–Stokes equations</h2>
       <p>Original paper by Levent Alpöge and Tristan Buckmaster. The authors report using Anthropic’s Claude models throughout their work. Their Lean development derives the conclusions from certificate conditions, which the authors report checking by a separate interval-arithmetic computation.</p>
-      <p><a href="navier-stokes-adapted-v9.pdf">Navier–Stokes reading edition v9 (PDF, 95 pages)</a></p>
+      <p><a href="../navier-stokes/adapted/">Annotated Navier–Stokes reader</a> · <a href="../navier-stokes/pdf/navier-stokes-adapted-v10.pdf">Reading edition v10 (PDF, 97 pages)</a> · <a href="../navier-stokes/pdf/adapted-edition-marked.pdf">Marked PDF</a> · <a href="../navier-stokes/adapted/navier-stokes-adapted-v10-tex.zip">Editorial TeX overlay</a></p>
+      <p><a href="navier-stokes-adapted-v9.pdf">Previous reading edition (v9 PDF)</a></p>
+      <p><a href="FiniteFormCounterexample.lean">Retained constants and omitted directions (Lean)</a> · <a href="lean-verification.json">Verification record</a></p>
       <p><a href="https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf">Authors’ manuscript</a> · <a href="https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546/lean">Authors’ Lean formalization</a></p>
     </article>
   </main>

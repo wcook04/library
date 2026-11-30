@@ -1,0 +1,71 @@
+{
+  "kind": "standalone Lean arithmetic verification",
+  "date": "2026-11-30",
+  "imports": [
+    "Init.Data.Rat.Lemmas"
+  ],
+  "files": [
+    {
+      "name": "FiniteFormCounterexample.lean",
+      "sha256": "092853f51fdaca4f3d4f0e4fb0c486d3faccfc42045330bcad2721c29dcd3d73",
+      "compiler": {
+        "version": "4.36.0-rc2",
+        "target": "arm64-apple-darwin24.6.0",
+        "commit": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+        "build_type": "Release"
+      },
+      "exit_status": 0,
+      "successful_command": "\"$HOME/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" FiniteFormCounterexample.lean",
+      "declarations": [
+        {
+          "name": "FluidsReader.orthogonalSplit_has_negative_weightedForm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "FluidsReader.retained_constants_positive_affine_form_indefinite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "scope": "Exact rational moment form of the scalar weighted affine example. Gives strict positivity on every nonzero retained constant, the negative affine witness, and the two positive diagonal contributions and negative mixed contribution in its unweighted orthogonal split."
+    },
+    {
+      "name": "EulerLaunchCoupling.lean",
+      "sha256": "8aa326d5158f6454d4fb53e84334251117ceab11fdbee126b2a31082e1a7caad",
+      "compiler": {
+        "version": "4.36.0-rc2",
+        "target": "arm64-apple-darwin24.6.0",
+        "commit": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+        "build_type": "Release"
+      },
+      "exit_status": 0,
+      "successful_command": "\"$HOME/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean\" EulerLaunchCoupling.lean",
+      "declarations": [
+        {
+          "name": "FluidsReader.inverse_launch_tilt_flips_third_pairing",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "FluidsReader.wave_strain_annihilates_transverse",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "scope": "Exact rational matrix products for the worked launch example following Proposition 2.8. Gives both unnormalized inherited pairings for the inverse tilt, the opposite sign for the third pairing at zero tilt, and annihilation of every transverse direction by the new wave’s rank-one strain."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+export{c as fetchModule,p as shellResource}from"./data-DB-6GF5W.js";

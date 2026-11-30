@@ -1,0 +1,2 @@
+import{i as e,o as t}from"./site-BcHv7Hkb.js";import{n}from"./router-CrKhktgt.js";var r=t();function i(){return(0,r.useEffect)(()=>{n({view:`read`,stage:e.slot},{replace:!0})},[]),null}export{i as FrontPage};
+//# sourceMappingURL=FrontPage-CCuGd0Ok.js.map

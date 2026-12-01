@@ -622,6 +622,37 @@
    ]
   },
   {
+   "id": "frontier-essay-reader",
+   "title": "Frontier Essay Reader",
+   "authors": [
+    "Dario Amodei",
+    "OpenAI"
+   ],
+   "href": "https://wcook04.github.io/frontier-essay-reader/",
+   "here": false,
+   "sentence": "Read Dario Amodei’s “We Must Pace the Frontier, Part 2” and OpenAI’s “People must remain in control of the future” word for word, with an explanation, questions and sourced notes beside every sentence.",
+   "counts": {},
+   "comparator": null,
+   "pages": [],
+   "search": null,
+   "tier": "essays",
+   "kind": "Annotated essays",
+   "provenance_label": "Essays by Dario Amodei and OpenAI",
+   "credits": [
+    [
+     "Reader",
+     "I used the funnel to explain writing outside mathematics."
+    ]
+   ],
+   "versions": [
+    {
+     "label": "Open the reader",
+     "href": "https://wcook04.github.io/frontier-essay-reader/"
+    }
+   ],
+   "mark": "frontier-essay-reader.svg"
+  },
+  {
    "id": "erdos-257",
    "title": "Which sums of 1/(2ⁿ − 1) are irrational?",
    "authors": [

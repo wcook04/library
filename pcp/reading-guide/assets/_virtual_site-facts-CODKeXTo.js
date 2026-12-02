@@ -1,0 +1,1 @@
+var e={ties:null,origins:null,mainRecord:`pcp-reading-guide.claim-pcp-theorem`,steps:null,kinds:null,leanLinks:null,audit:null,references:0,plainTitles:null,lean:null,theorem1:null,build:null,extraction:null,scan:{sorry:[],axiomDeclarations:0,files:5}};export{e as t};

@@ -1,0 +1,15 @@
+# A counterexample to the invariant subspace problem on ℓ²
+
+> A counterexample to the invariant subspace problem on ℓ², by Claude (Anthropic), read beside its Lean. Paper and Lean by Claude (Anthropic), with reading notes informed by Terence Tao’s walkthrough. Anthropic researchers report that they read and confirmed the argument and helped improve the presentation. The reading notes draw on Terence Tao’s live walkthrough, Reading the negative answer to the invariant subspace problem. The Library drafted the notes with AI and checked their source passages and video anchors.
+
+The Library checked the returned annotations against the pinned sources and tested their worked examples. The passage-to-Lean mappings retain their recorded review states.
+
+## Read
+
+- [A counterexample to the invariant subspace problem on ℓ²](https://wcook04.github.io/library/isp-hilbert-spaces/)
+
+## Data
+
+All data is static JSON under https://wcook04.github.io/library/isp-hilbert-spaces/edition/. Start at edition/index.json: it maps API routes to files.
+
+The Lean index has 14 modules and 347 declarations.

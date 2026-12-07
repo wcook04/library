@@ -119,6 +119,61 @@
    ]
   },
   {
+   "id": "isp-hilbert-spaces",
+   "title": "A counterexample to the invariant subspace problem on ℓ²",
+   "authors": [
+    "Claude (Anthropic)"
+   ],
+   "href": "/library/isp-hilbert-spaces/",
+   "here": true,
+   "sentence": "Constructs a bounded operator on complex ℓ² whose only closed invariant subspaces are zero and the whole space.",
+   "counts": {
+    "phrases": 97,
+    "statements": 6,
+    "lean": 73
+   },
+   "comparator": null,
+   "pages": [
+    {
+     "title": "Terence Tao’s live reading",
+     "href": "/library/https://www.youtube.com/watch?v=uMrZxpr8gWE"
+    },
+    {
+     "title": "The authors’ PDF",
+     "href": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf"
+    }
+   ],
+   "search": "/library/_index/search/isp-hilbert-spaces.json",
+   "tier": "research",
+   "kind": "Author’s paper with reading notes",
+   "provenance": "anthropic",
+   "provenance_label": "Credit: Anthropic",
+   "credits": [
+    [
+     "Paper and Lean",
+     "Claude (Anthropic)"
+    ],
+    [
+     "Walkthrough",
+     "Terence Tao. His live reading informed the annotations."
+    ]
+   ],
+   "versions": [
+    {
+     "label": "Open reader",
+     "href": "/library/isp-hilbert-spaces/"
+    },
+    {
+     "label": "Original PDF",
+     "href": "/library/isp-hilbert-spaces/pdf/paper.pdf"
+    },
+    {
+     "label": "Terence Tao’s walkthrough",
+     "href": "https://www.youtube.com/watch?v=uMrZxpr8gWE"
+    }
+   ]
+  },
+  {
    "id": "talagrand-parisi",
    "title": "The Parisi formula",
    "authors": [

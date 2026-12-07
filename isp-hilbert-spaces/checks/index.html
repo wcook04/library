@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What ran · The invariant subspace counterexample</title>
+    <meta
+      name="description"
+      content="A counterexample to the invariant subspace problem on ℓ², by Claude (Anthropic), read sentence by sentence beside its Lean."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="A counterexample to the invariant subspace problem on ℓ²" />
+    <meta
+      property="og:description"
+      content="By Claude (Anthropic). Each phrase opens the Lean that states it."
+    />
+    <meta property="og:url" content="https://wcook04.github.io/library/isp-hilbert-spaces/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="describedby" href="/library/isp-hilbert-spaces/llms.txt" type="text/plain" />
+    <meta name="author" content="Will Cook" />
+    <meta name="theme-color" content="#f8f0e2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1526" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/library/isp-hilbert-spaces/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("lx-theme");
+          if (stored === "light" || stored === "dark") document.documentElement.setAttribute("data-theme", stored);
+        } catch (e) {}
+      })();
+      // The paper's text waits, hidden but laid out, until its fonts (preloaded below) are in, or
+      // 100 ms at most, so a formula never paints in a fallback face and then shifts.
+      (function () {
+        var root = document.documentElement;
+        if (!document.fonts || !document.fonts.load) return;
+        root.classList.add("fonts-wait");
+        var done = function () {
+          root.classList.remove("fonts-wait");
+        };
+        setTimeout(done, 100);
+        document.addEventListener("DOMContentLoaded", function () {
+          Promise.all(["1em KaTeX_Main", "italic 1em KaTeX_Math", "1em 'STIX Two Text'"].map(function (face) {
+            return document.fonts.load(face);
+          })).then(done, done);
+        });
+      })();
+    </script>
+    <style>html.fonts-wait .paper{visibility:hidden}</style>
+    <script type="module" crossorigin src="/library/isp-hilbert-spaces/assets/index-C6_rshfh.js"></script>
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/react-DHsaPJjs.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/react-dom-DAahB9cB.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/figures-GnzBC4h1.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/jsx-runtime-Bnjprm-Z.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/skeletonView-BPFG0-kG.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/theme-Bo3954rl.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/site-B49Nq174.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/lean-BkWtpz50.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/data-xNH2-io_.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/router-Dq2_qya_.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/papers-DZ0qgxdn.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/siteName-WzlMIfwC.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/TopBar-DEgENFMh.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/cite-DGqnZxkl.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/ties-D9NNKaGv.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/restore-BJUaN-85.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/mainGoal-DBJkufuN.js">
+    <link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/aids-DnlSRJMJ.js">
+    <link rel="stylesheet" crossorigin href="/library/isp-hilbert-spaces/assets/figures-DV8vOBon.css">
+    <link rel="stylesheet" crossorigin href="/library/isp-hilbert-spaces/assets/TopBar-BnduRX0B.css">
+    <link rel="stylesheet" crossorigin href="/library/isp-hilbert-spaces/assets/index-BGA2c3vZ.css">
+    <link rel="stylesheet" crossorigin href="/library/isp-hilbert-spaces/assets/reader-content-DsV6akWX.css">
+  <link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Main-Bold-Cx986IdX.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Main-Regular-B22Nviop.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Math-Italic-t53AETM-.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/KaTeX_Size3-Regular-gV2CO0n9.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/source-sans-3-latin-wght-normal-Bo_j9asI.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/stix-two-text-latin-400-italic-BLib6pG4.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/stix-two-text-latin-400-normal-Dm29J5Fl.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/assets/stix-two-text-latin-500-normal-QKEzPprE.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/index.json" as="fetch" crossorigin /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/ChecksPage-pLUOQo3L.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/react-DHsaPJjs.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/jsx-runtime-Bnjprm-Z.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/site-B49Nq174.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/lean-BkWtpz50.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/data-xNH2-io_.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/router-Dq2_qya_.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/useAlignment-ojSLpmB8.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/summary-sOsW_Pvd.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/_virtual_site-facts-mybEndjT.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/data-v0X6401e.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/resolve-CLIj--uS.js" /><link rel="modulepreload" crossorigin href="/library/isp-hilbert-spaces/assets/tokenize-C5yNsREG.js" /><link rel="preload" as="style" crossorigin href="/library/isp-hilbert-spaces/assets/ChecksPage-B1VLThQ5.css" /><link rel="preload" href="/library/isp-hilbert-spaces/edition/277c60eb96254b87adff213e73655517967849c5a69932e3eb1000d4cdd7f22a.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/a2e23f21e51c2aba67feadef3904bf6a4469816c5482700c49cda8e646b9d202.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/42111621131cbd2a60517fc9c6fe1d89f68d9367cdf80e01f03f6f011f51cebd.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/81e0e9553771ea7c250e98a836eadc790d536d0db7c9d9c62e5c839cec9474ca.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/aa20f974afab875a1c4d99087964364fce53e566e061c130e4ff272df7e250e7.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/dcad581c4d04773d782c61f0bfb6fefc6d572df1e997533c38664829ad35ad4d.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/a660620183d98e416fd8ad3d0242085f5078063570573e28350cfd865d603da5.json" as="fetch" crossorigin /><link rel="preload" href="/library/isp-hilbert-spaces/edition/44c4b50b5cb47c12834ee318deed5e9014874c3ba3a676f4a33534a6fece5b8d.json" as="fetch" crossorigin /></head>
+  <body>
+    <div id="root"><div class="app"><header class="topbar">
+<a class="skip-link" href="#main">Skip to content</a>
+<a class="topbar__title" href="/library/isp-hilbert-spaces/" translate="no"><span class="topbar__title-text">The invariant subspace counterexample</span></a>
+<div class="topbar__right">
+<details class="site-menu"><summary class="control control--plain menu-toggle"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Menu</summary>
+<div class="site-menu__panel"><nav aria-label="Main"><p class="site-menu__label" id="static-read">Read</p><ul class="site-menu__list" aria-labelledby="static-read"><li><a class="readmenu__item" href="/library/isp-hilbert-spaces/">A counterexample to the invariant subspace problem on ℓ²</a></li></ul><ul class="site-menu__list site-menu__routes"><li><a class="readmenu__item" href="/library/isp-hilbert-spaces/map/">Map</a></li><li><a class="readmenu__item" href="/library/isp-hilbert-spaces/compare/">Compare</a></li><li><a class="readmenu__item" href="/library/isp-hilbert-spaces/lean/">Lean index</a></li></ul></nav></div>
+</details>
+<a class="topbar__brand" href="https://wcook04.github.io/" rel="author" translate="no"><img src="/library/isp-hilbert-spaces/plectis.svg" alt="" width="22" height="22">Will Cook</a>
+</div>
+</header><main id="main" class="app__main"></main></div></div>
+    <noscript>
+      <p style="max-width: 40rem; margin: 4rem auto; font-family: Georgia, serif; line-height: 1.6">
+        The papers, the Lean beside them, the argument map and the comparisons on this site are drawn in the browser and need JavaScript. The paper and its Lean are in the repository under <code>instances/isp-hilbert-spaces/</code>.
+      </p>
+    </noscript>
+  </body>
+</html>

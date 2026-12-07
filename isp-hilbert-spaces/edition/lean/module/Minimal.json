@@ -1,0 +1,1 @@
+{"declarations":[],"imports":["Minimal.Main"],"module":"Minimal","path":"Minimal.lean","sha256":"f548158564ce6cf3af54d6c1b3bd5dda901bb1686811abb3e2239a231422cdff","source":"/-\nCopyright (c) 2026 Anthropic, PBC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nSPDX-License-Identifier: Apache-2.0\n-/\nimport Minimal.Main\n"}

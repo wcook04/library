@@ -1,1 +1,0 @@
-export{c as fetchModule,p as shellResource}from"./data-Do1ArGks.js";

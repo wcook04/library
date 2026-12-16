@@ -1,0 +1,2 @@
+import{t as e}from"./react-DHsaPJjs.js";import{i as t}from"./site-B-Q64R8E.js";import{n}from"./router-CSSmCEK0.js";var r=e();function i(){return(0,r.useEffect)(()=>{n({view:`read`,stage:t.slot},{replace:!0})},[]),null}export{i as FrontPage};
+//# sourceMappingURL=FrontPage-CobSLOiJ.js.map
